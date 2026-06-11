@@ -43,8 +43,8 @@ public class s1 {
         quickSort(arr, 0, n - 1);
 
         System.out.print("Sorted: ");
-        for (int x : arr)
-            System.out.print(x + " ");
+        for (int i=0;i<n ;i++)
+            System.out.print(arr[i] + " ");
 
         sc.close();
     }

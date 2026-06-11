@@ -2,7 +2,7 @@ import java.util.*;
 
 public class Dijkstra {
 
-    static final int INF = 9999;
+    static final int INF = Integer.MAX_VALUE;
 
     static int min(int[] dist, boolean[] visited, int n) {
         int m = INF, index = -1;
